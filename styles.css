@@ -151,9 +151,9 @@ a:hover { text-decoration: underline; }
      Make this an outlined button with a blue border and matching text.
      (e.g., border: 2px solid ...; color: ...; background: transparent)
   */
-  border: 2px solid #D6A65E;
+  border: 2px solid #57524B;
   color: #57524B;
-  background: transparent;
+  background: #F3E6C9;
 }
 
 /* ===== Features (3 columns) ===== */
@@ -361,5 +361,6 @@ a:hover { text-decoration: underline; }
   color: #666;
   margin: 6px 0;
 }
+
 
 
